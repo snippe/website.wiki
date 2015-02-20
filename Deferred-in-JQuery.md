@@ -11,3 +11,11 @@
         deferred.fail(function (message) {
             console.log('fail ' + message);
         });
+
+
+Try using 
+deferred.reject("test");
+
+or
+
+deferred.resolve("test");
