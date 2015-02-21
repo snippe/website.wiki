@@ -12,10 +12,21 @@
             console.log('fail ' + message);
         });
 
-
 Try using 
-deferred.reject("test");
+deferred.resolve("test");
+done test
+then test
+
+deferred.state()
+"resolved"
 
 or
 
-deferred.resolve("test");
+deferred.reject("test");
+fail test
+
+deferred.state()
+"rejected"
+
+
+***
